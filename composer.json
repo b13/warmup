@@ -1,6 +1,12 @@
 {
   "name": "b13/warmup",
   "description": "This extension adds a CLI script to warmup the caches.",
+  "homepage": "https://b13.com/typo3-extensions/proxycachemanager?utm_source=packagist&utm_medium=referral&utm_campaign=warmup#cache-warmup",
+  "support": {
+    "docs": "https://b13.com/typo3-extensions/proxycachemanager?utm_source=packagist&utm_medium=referral&utm_campaign=warmup#cache-warmup",
+    "source": "https://github.com/b13/warmup",
+    "issues": "https://github.com/b13/warmup/issues"
+  },
   "type": "typo3-cms-extension",
   "keywords": ["TYPO3 CMS", "CLI", "Cache"],
   "license": "GPL-2.0-or-later",
